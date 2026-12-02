@@ -32,6 +32,7 @@ android-commandlinetools
 android-performance-analyzer
 android-platform-tools
 android-studio
+anicraft
 anki
 annotate
 anomaly-hex
@@ -73,6 +74,7 @@ auto-claude
 auto-subs
 autopkgr
 avast-secure-browser
+avec
 azookey
 balance-lock
 balenaetcher
@@ -211,7 +213,6 @@ craft
 craft-agents
 crest-browser
 crisp
-cursor
 cursor-cli
 customshortcuts
 cutter
@@ -419,9 +420,11 @@ grandperspective
 greenfoot
 greensignal
 gretl
+greycard
 gridcraft
 gridtracker2
 grok-bot
+grok-build-app
 gyroflow
 halloy
 hammerspoon
@@ -576,6 +579,7 @@ littlebird
 livebook
 lm-studio-bionic
 local-studio
+localsr
 locationsimulator
 lockrattler
 lody
@@ -627,6 +631,7 @@ marta
 masscode
 massreplaceit
 mater
+materialcraft
 mathcha-notebook
 mcpbundler
 mdhero
@@ -1075,10 +1080,12 @@ syntax-highlight
 sysex-librarian
 systhist
 t3-code
+t3-code-cli
 tabby
 tablecruncher
 tableplus
 tablepro
+tabletist
 tabularis
 taccy
 tactile
@@ -1106,6 +1113,7 @@ texshop
 textgrabber2
 textmate
 textream
+texturecraft
 textus
 thaw
 the-unarchiver
@@ -1133,6 +1141,7 @@ timescribe
 tine
 tiny-player
 tinycast
+tinyhand
 todometer
 tofu
 token-monitor
@@ -1253,6 +1262,7 @@ yed
 yojam
 youtube-to-mp3
 yt-music
+zap
 zappy
 zed
 zed-delta

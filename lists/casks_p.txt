@@ -154,6 +154,7 @@ blisk
 blocs
 blood-on-the-clocktower-online
 bloom
+bloopemail
 blueharvest
 bluewallet
 bluos-controller
@@ -462,6 +463,7 @@ flick
 flickr-uploadr
 flixtools
 flock-app
+floodtide
 flox
 flutterflow
 flyenv
@@ -662,6 +664,7 @@ kiro
 kiro-cli
 kiwi-for-gmail
 klokki
+kmeet
 knime
 kodelife
 kogiqa
@@ -891,6 +894,7 @@ netspot
 netviews
 network-radar
 nextcloud
+nextcloud-office
 nextcloud-talk
 ngrok
 nifty
@@ -1222,6 +1226,7 @@ segger-embedded-studio
 segger-jlink
 segger-ozone
 sejda-pdf
+senadevicemanager
 sencha
 send-anywhere
 sensei
@@ -1331,6 +1336,7 @@ stirling-pdf
 stoplight-studio
 strawberry
 streamlabs
+strongvpn
 studio-3t
 subgit
 sublime-merge
@@ -1571,6 +1577,7 @@ wondershare-filmora
 wondershare-uniconverter
 wooshy
 wootility
+wordpress-studio
 work-louder-input
 workflowy
 worksheetcrafter

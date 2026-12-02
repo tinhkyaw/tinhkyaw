@@ -30,7 +30,6 @@ chezscheme
 clipboard
 clojure
 cloudflare-cli4
-cloudflare-wrangler
 cmake
 cocoapods
 colima
@@ -284,6 +283,7 @@ virtualenvwrapper
 vivid
 watchman
 wget
+wrangler
 wxmaxima
 xdot
 xh
