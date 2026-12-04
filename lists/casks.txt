@@ -65,6 +65,7 @@ aside
 asset-catalog-tinkerer
 astro-editor
 astrofox
+asyar
 athas
 atlas-app
 atoll
@@ -141,7 +142,6 @@ caskhub
 catch
 cate
 cavalry
-cc-pocket
 ccmenu
 celestia
 cemu
@@ -211,6 +211,7 @@ cpu-info
 cpuinfo
 craft
 craft-agents
+craft-anything
 crest-browser
 crisp
 cursor-cli
@@ -716,6 +717,7 @@ netiquette
 netlogo
 netnewswire
 netron
+network-share-mounter
 network-weather
 nextdns-app
 nextpad++
@@ -875,6 +877,7 @@ processing
 processmonitor
 protokol
 proxybridge
+pruneo
 prusaslicer
 psychopy
 psysonic
@@ -933,6 +936,7 @@ retrace
 revisionist
 revpdf-editor
 rew
+rex-app
 ricochet-refresh
 rio
 ripme
@@ -1030,6 +1034,7 @@ soqlxplorer
 soulver-cli
 soundcraft
 sourcetree
+sozoro
 space-rabbit
 spacedrive
 sparsity
@@ -1259,6 +1264,7 @@ yacreader
 yap-app
 yattee
 yed
+yesplaymusic
 yojam
 youtube-to-mp3
 yt-music

@@ -1467,7 +1467,6 @@ tresorit
 trickster
 triggerflo
 tripmode
-tritium
 trivial
 truhu
 trunk-io
