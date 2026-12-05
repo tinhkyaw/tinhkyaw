@@ -397,6 +397,7 @@ naver-whale
 nebius
 neovide-app
 nestopia
+netbird-app
 nexonplug
 nightfall
 nostalgiapp
@@ -482,6 +483,7 @@ qmk-toolbox
 quba
 qudedup-extract-tool
 quicktune
+quiet
 quitter
 rancher
 raw-photo-processor

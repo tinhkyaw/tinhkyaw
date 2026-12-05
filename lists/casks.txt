@@ -175,6 +175,7 @@ clips-ide
 clipy
 clocker
 cloudcompare
+cloudroom
 cmd
 cmpxat
 cmtrace-open
@@ -328,6 +329,7 @@ flrig
 fluidvoice
 flutter
 flux-app
+fluxdown
 fluxer
 flycut
 focu
@@ -742,6 +744,7 @@ notunes
 nperf
 nteract
 nugget
+numara
 numi
 nvalt
 nvidia-geforce-now
@@ -810,6 +813,7 @@ overview
 ovito
 owlocr
 owocr
+oxideterm
 p2p-kiwi
 packetsender
 paintbrush
@@ -900,7 +904,7 @@ qr-journal
 quarto
 quicklook-video
 quicksilver
-quiet
+quiet-md
 r-app
 r-rig-app
 racket
@@ -959,6 +963,7 @@ sage
 sanductor
 satdump
 satyrn
+scape
 scilab
 scratch
 screendrop

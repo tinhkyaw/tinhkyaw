@@ -1283,6 +1283,7 @@ snagit
 snapline
 snapmotion
 snippety
+snowflake-odbc
 softraid
 softube-central
 songkong

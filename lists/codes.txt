@@ -101,8 +101,6 @@ mitaki28.vscode-clang
 mkxml.vscode-filesize
 mrmlnc.vscode-autoprefixer
 ms-azuretools.vscode-docker
-ms-dotnettools.blazorwasm-companion
-ms-dotnettools.vscode-dotnet-pack
 ms-edgedevtools.vscode-edge-devtools
 ms-inkling.ms-inkling
 msjsdiag.cordova-tools
