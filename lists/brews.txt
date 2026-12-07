@@ -79,7 +79,6 @@ ghi
 git-delta
 git-friendly/git-friendly/git-friendly
 git-lfs
-git-subrepo
 gitui
 glances
 gleam

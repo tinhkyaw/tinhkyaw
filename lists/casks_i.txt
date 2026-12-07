@@ -214,6 +214,7 @@ font-sf-arabic
 font-sf-armenian
 font-sf-georgian
 font-sf-hebrew
+foqos
 fredm-fuse
 freeze
 fs-uae-emulator

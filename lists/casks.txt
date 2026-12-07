@@ -210,6 +210,7 @@ coteditor
 couchbase-server-community
 cpu-info
 cpuinfo
+cra
 craft
 craft-agents
 craft-anything
@@ -541,6 +542,7 @@ keyty
 kicad
 kid3
 kindle-comic-converter
+kiri
 kirocrew
 kiwidesk
 kiwix
@@ -1243,6 +1245,7 @@ whispering
 white-rabbit
 whodb
 willow-voice
+winc
 windscribe
 wireshark-app
 witsy
