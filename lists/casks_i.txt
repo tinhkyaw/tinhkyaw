@@ -618,6 +618,7 @@ unnaturalscrollwheels
 unshaky
 upload-remote
 usb-overdrive
+utterly
 vamiga
 vcmi
 veracrypt

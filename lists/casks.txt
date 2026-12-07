@@ -323,6 +323,7 @@ flacon
 fldigi
 flightgear
 fliqlo
+floe
 floorp
 flow5
 flowvision
@@ -500,6 +501,7 @@ jamulus
 jan
 jasp
 jasper-app
+jayjay
 jbrowse
 jclasslib-bytecode-viewer
 jdk-mission-control
@@ -798,6 +800,7 @@ opensoundmeter
 openusage
 openwhispr
 openwork
+openworker
 orange
 orchard
 origami-studio

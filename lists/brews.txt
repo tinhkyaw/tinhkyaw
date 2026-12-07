@@ -112,7 +112,6 @@ isort
 istioctl
 jbang
 jenv
-jj
 jmeter
 jq
 juliaup
