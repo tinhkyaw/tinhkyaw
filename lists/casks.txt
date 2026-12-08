@@ -629,6 +629,7 @@ maestri
 maestro
 magicquit
 magpie
+mailx
 maintenance
 mangodisk
 markdown-preview
@@ -828,6 +829,7 @@ pale-moon
 pallycompanion
 pandora
 panoply
+paperback
 paradev
 paraview
 parsify
