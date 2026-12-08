@@ -541,6 +541,7 @@ keyclu
 keyman
 keystore-explorer
 keyty
+khua
 kicad
 kid3
 kindle-comic-converter
@@ -952,7 +953,6 @@ ripme
 rivet
 rnote
 roaringapps
-rockxy
 roslynpad
 routine
 rowel

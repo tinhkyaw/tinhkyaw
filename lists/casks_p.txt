@@ -842,7 +842,6 @@ moradownloader
 morgen
 morisawa-desktop-manager
 mosaic
-motion
 motionik
 motu-m-series
 mountain-duck
@@ -1460,7 +1459,6 @@ touchswitcher
 tourbox-console
 tower
 tpvirtual
-tracexy
 trader-workstation
 transcribe
 transfer
