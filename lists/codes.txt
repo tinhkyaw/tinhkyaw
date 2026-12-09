@@ -68,6 +68,7 @@ heybourn.headwind
 humao.rest-client
 ibm.output-colorizer
 idleberg.icon-fonts
+ionide.ionide-fsharp
 ionutvmi.path-autocomplete
 jakob101.relativepath
 james-yu.latex-workshop
