@@ -430,6 +430,7 @@ opera
 opera-air
 opera-gx
 opgg
+osmates
 osu
 otto-matic
 outerbase-studio

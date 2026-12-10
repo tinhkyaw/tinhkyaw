@@ -78,7 +78,6 @@ avast-secure-browser
 avec
 azookey
 balance-lock
-balenaetcher
 banksiagui
 bb
 bdash
@@ -136,6 +135,7 @@ capcut
 capso
 capsomnia
 captain
+capy
 cardinal
 cardinal-search
 caskhub
@@ -177,6 +177,7 @@ clocker
 cloudcompare
 cloudroom
 cmd
+cmdr
 cmpxat
 cmtrace-open
 cmux
@@ -296,6 +297,7 @@ emojipedia
 epic-games
 equinox
 espanso
+etcher
 etrecheckpro
 eul
 evernote
@@ -1032,6 +1034,7 @@ smoothcsv
 snapndrag
 snapzy
 snipaste
+snowhush
 soapui
 socialstream
 sol
@@ -1279,9 +1282,11 @@ yap-app
 yattee
 yed
 yesplaymusic
+yogurt
 yojam
 youtube-to-mp3
 yt-music
+yuzeguitarist-deck
 zap
 zappy
 zed

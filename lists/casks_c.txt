@@ -133,6 +133,7 @@ neteasemusic
 ntfstool
 nuphyio
 nutstore
+ohmyshot
 one-switch
 only-switch
 opencat
@@ -157,6 +158,7 @@ qspace-pro
 quarkclouddrive
 readmoreading
 sakura
+shadowsocksx-ng
 shell360
 shimonote
 simpletex
