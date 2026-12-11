@@ -292,6 +292,7 @@ elan
 elasticvue
 electerm
 electron-fiddle
+ellipsus
 emdash
 emojipedia
 epic-games
@@ -436,6 +437,7 @@ gyroflow
 halloy
 hammerspoon
 handbrake-app
+hark
 harper-desktop
 hdfview
 headlamp
@@ -900,6 +902,7 @@ publii
 publish-or-perish
 pulsar
 pulse
+punkto
 puremac
 purge
 pycharm-oss
