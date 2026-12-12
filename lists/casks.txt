@@ -163,6 +163,7 @@ clariti
 claude
 claude-code
 claude-devtools
+claude-duet
 claude-status-bar
 claudoscope
 cleanmymac-cli
@@ -455,7 +456,6 @@ hol-guard
 home-assistant
 homebrew-app
 hora-calendar
-horos
 hotkeyclash
 hotovo-aider-desk
 hovrly

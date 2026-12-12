@@ -450,6 +450,7 @@ phoenix
 phtv
 pia
 pibar
+pickle-app
 piphero
 pixel-shift-combiner
 playcover-community
