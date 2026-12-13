@@ -613,7 +613,6 @@ insync
 integrity
 intellij-idea
 internxt-drive
-interviewman
 intune-company-portal
 invoker
 ipvanish-vpn

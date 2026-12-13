@@ -340,6 +340,7 @@ losslessswitcher
 lotus
 luanti
 lulu
+lutris
 maa
 macai
 mace
@@ -472,6 +473,7 @@ profit
 progressive-downloader
 projectlibre
 prolific-pl2303
+protonplus
 provisionql
 proxy-audio-device
 psiphon-conduit

@@ -166,6 +166,7 @@ sina-finance
 sjmcl
 snapmaker-luban
 snapmaker-orca
+snug
 sodamusic
 sourcegit
 squirrel-app
