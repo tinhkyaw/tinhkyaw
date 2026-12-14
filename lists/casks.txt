@@ -341,7 +341,6 @@ fluxer
 flycut
 focu
 foks
-font-google-sans
 font-google-sans-code
 font-meslo-for-powerlevel10k
 font-new-york
@@ -934,6 +933,7 @@ radix
 ransomwhere
 rapidapi
 raspberry-pi-imager
+raven-reader
 rawtherapee
 raycast
 rclone-ui
@@ -971,6 +971,7 @@ roaringapps
 roslynpad
 routine
 rowel
+rscode
 rsyncui
 ruffle
 runcat-neo
