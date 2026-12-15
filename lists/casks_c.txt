@@ -178,6 +178,7 @@ switchhosts
 taobao
 taphouse
 tauritavern
+tavotto
 telari
 tencent-lemon
 tencent-meeting

@@ -293,6 +293,7 @@ cyd
 dana-dex
 dante-controller
 dante-via
+dante-virtual-soundcard
 dash
 dashcam-viewer
 datadog-agent
@@ -783,6 +784,7 @@ merlin-project
 meru
 mesh
 meta
+meta-quest-virtual-display
 meta-vr-developer-hub
 metaimage
 metarename

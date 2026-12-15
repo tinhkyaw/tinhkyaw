@@ -363,7 +363,6 @@ maru-jan
 material-maker
 mcreator
 mediathekview
-meta-quest-remote-desktop
 mgba-app
 middleclick
 middledrag

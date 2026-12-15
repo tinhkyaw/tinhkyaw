@@ -228,6 +228,7 @@ daruma
 data-science-studio
 datweatherdoe
 davit
+dawn
 db-browser-for-sqlite
 db-pro
 dbeaver-community
@@ -297,6 +298,7 @@ electron-fiddle
 ellipsus
 emdash
 emojipedia
+enviouswispr
 epic-games
 equinox
 espanso
