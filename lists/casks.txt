@@ -1248,6 +1248,7 @@ vivaldi
 viz
 vlc
 vmlx
+vmpal
 voiden
 vorssaint
 vorta
