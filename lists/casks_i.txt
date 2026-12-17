@@ -252,7 +252,6 @@ greenery
 grids
 grs-bluewallet
 gureumkim
-gzdoom
 hancom-docs
 hancom-word
 handy
@@ -581,6 +580,7 @@ swiftcord
 swiftdialog
 swish
 switchbar
+tally-arbiter
 tartelet
 teamwork-graph-cli
 telegram-a

@@ -94,6 +94,7 @@ izip
 jyutping
 karing
 kero
+kettu
 keymanager
 kimi
 kimis
@@ -130,7 +131,6 @@ mumuplayer
 musiver
 navicat-data-modeler
 neteasemusic
-ntfstool
 nuphyio
 nutstore
 ohmyshot
@@ -196,8 +196,6 @@ uuremote
 vbrokers
 videofusion
 viso
-visual-paradigm
-visual-paradigm-ce
 waku
 wallpapermachine
 wechat

@@ -73,10 +73,12 @@ au-lab
 audacity
 auto-claude
 auto-subs
+autoclip
 autopkgr
 avast-secure-browser
 avec
 azookey
+backglow
 balance-lock
 banksiagui
 bb
@@ -287,6 +289,7 @@ easydmg
 easyfind
 ebmac
 eclipse-platform
+editroom
 eez-studio
 effect-house
 effectcraft
@@ -487,6 +490,7 @@ inkscape
 inkstitch
 inky
 input-source-pro
+inputconfig
 intellij-idea-oss
 interviewman
 invisor-lite
@@ -778,6 +782,7 @@ odbc-manager
 oleafly
 ollama-binary
 omnidisksweeper
+omnigent
 onexrayse
 onionshare
 onit-sidekick
@@ -1104,6 +1109,7 @@ super-productivity
 supercollider
 surge-xt
 suspicious-package
+suzuri
 sweet-home3d
 swiftbar
 swiftformat-for-xcode

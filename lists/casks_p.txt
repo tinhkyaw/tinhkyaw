@@ -96,6 +96,7 @@ audiorelay
 audioroute
 audirvana
 audius
+auracle-x
 auto-tune-central
 autodesk-fusion
 automounterhelper
@@ -175,6 +176,7 @@ brave-origin
 bria
 browser-actions
 browser-deputy
+browserstacklocal
 bruno
 btp
 buckets
@@ -311,6 +313,7 @@ dbvr
 dcommander
 dda
 ddpm
+decimator-ucp
 deckset
 deepl
 deezer
@@ -401,6 +404,7 @@ engine-dj
 enpass
 ente
 ente-auth
+enttec-emu
 epoccam
 epson-print-layout
 eqmac
@@ -748,6 +752,7 @@ mailbird
 mailbutler
 mailspring
 mailsteward
+maltego
 mamp
 manico
 manictime
@@ -925,6 +930,7 @@ novation-components
 nozbe
 nrf-connect
 nrfutil
+ntfstool-pro
 nucleo
 nuclino
 obscura-vpn
@@ -963,7 +969,6 @@ orbit
 orbstack
 orcasheets
 orka
-orka-desktop
 orka-vm-tools
 orka3
 outline
