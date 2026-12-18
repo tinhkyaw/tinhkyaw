@@ -943,6 +943,7 @@ raspberry-pi-imager
 raven-reader
 rawtherapee
 raycast
+raycast-agents
 rclone-ui
 react-native-debugger
 reactotron
