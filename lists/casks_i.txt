@@ -181,6 +181,7 @@ ecodms-client
 egovframedev
 elecom-mouse-util
 electron-cash
+electrum
 elemental
 elephicon
 emacs-app
@@ -569,7 +570,7 @@ stillcolor
 stockbit
 structuredlogviewer
 studio-3t-community
-studiolinkstandalone
+studiolink
 supertuxkart
 support
 supportcompanion

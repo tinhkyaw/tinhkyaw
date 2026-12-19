@@ -865,6 +865,7 @@ mpluginmanager
 mqttfx
 mqttx
 msgfiler
+msty-handy
 mstystudio
 mullvad-vpn
 multidock
