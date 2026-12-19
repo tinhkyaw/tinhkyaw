@@ -212,6 +212,7 @@ cashnotify
 castr
 ccleaner
 charles
+chatcut
 chatwise
 chatwork
 cheetah3d
