@@ -1096,6 +1096,7 @@ stats
 steam
 stellarium
 storyboarder
+strata-files
 stratoshark
 stremio
 stringz

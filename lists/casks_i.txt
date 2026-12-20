@@ -633,6 +633,7 @@ vesktop
 viable
 viables
 vibetunnel
+vip-access
 virtualc64
 virtualgl
 visualboyadvance-m
