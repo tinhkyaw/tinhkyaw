@@ -260,6 +260,7 @@ devtoys
 dexed
 dhs
 diagnostics
+diffcode
 diffusionbee
 digital
 dimble
@@ -282,6 +283,7 @@ doxygen-app
 drawbot
 drawio
 drawpen
+drivecraft
 dropbox@beta
 duckduckgo
 dwellclick
@@ -712,6 +714,7 @@ mountmate
 mounty
 mp3gain-express
 mps
+mrbizarro-phosphene
 mucommander
 muesli
 mujoco
@@ -868,7 +871,6 @@ petrichor
 pgadmin4
 pgen
 phoenix-slides
-phosphene
 photocraft
 photosrevive
 photostickies
@@ -1145,6 +1147,7 @@ tapmap
 task-manager-tmog
 taskexplorer
 tastytrade
+tauon
 telegram
 temurin
 temurin@11
@@ -1303,6 +1306,7 @@ xprocheck
 xquartz
 xrg
 xscreensaver
+yab
 yacreader
 yap-app
 yattee
