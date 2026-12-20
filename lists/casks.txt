@@ -226,6 +226,7 @@ cutter
 cyberduck
 daisydisk
 dangerzone
+darkline
 daruma
 data-science-studio
 datweatherdoe
@@ -848,10 +849,12 @@ pandora
 panoply
 paperback
 paradev
+parallel-code
 paraview
 parsify
 paseo
 passenger-ide
+patchy
 pd
 pdfcraft
 pdfsam-basic
