@@ -69,6 +69,7 @@ asyar
 athas
 atlas-app
 atoll
+atomic-chat
 au-lab
 audacity
 auto-claude
@@ -235,6 +236,7 @@ davit
 dawn
 db-browser-for-sqlite
 db-pro
+dbcode
 dbeaver-community
 dbgate
 dbngin
@@ -795,6 +797,7 @@ onit-sidekick
 onlook
 ontime
 onyx
+op-studio
 open-data-editor
 open-design
 open-island
@@ -1102,6 +1105,7 @@ standard-notes
 stats
 steam
 stellarium
+stencil-tern
 storyboarder
 strata-files
 stratoshark

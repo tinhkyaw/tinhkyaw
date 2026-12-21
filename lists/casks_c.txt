@@ -48,6 +48,7 @@ cloudnet
 codebuddy
 codebuddy-cn
 colamd
+crossdesk
 crosspaste
 dbx
 deepchat
@@ -129,6 +130,7 @@ motty
 mubu
 mumuplayer
 musiver
+myagents
 navicat-data-modeler
 neteasemusic
 nuphyio
