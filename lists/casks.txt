@@ -220,6 +220,7 @@ craft-agents
 craft-anything
 crest-browser
 crisp
+crypt
 cursor-cli
 customshortcuts
 cutter
@@ -289,6 +290,7 @@ duckduckgo
 dwellclick
 ea
 easydmg
+easyeda-pro
 easyfind
 ebmac
 eclipse-platform

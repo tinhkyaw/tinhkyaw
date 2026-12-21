@@ -192,6 +192,7 @@ cacher
 cadran
 caido
 caldigit-docking-utility
+caldigit-thunderbolt-charging
 caldigit-usb-hub-support-driver
 calendar-366
 calibrite-profiler
