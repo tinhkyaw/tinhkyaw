@@ -91,6 +91,7 @@ beekeeper-studio
 beeper
 bettercapture
 bettercmdtab
+betterwispr
 beutl
 bibdesk
 biglybt
@@ -652,6 +653,7 @@ mactracker
 maestri
 maestro
 magicquit
+magnitude
 magpie
 mailx
 maintenance
@@ -882,6 +884,7 @@ photocraft
 photosrevive
 photostickies
 physics-101
+pi-roam
 pictogram
 picview
 pieces
@@ -1199,6 +1202,7 @@ tine
 tiny-player
 tinycast
 tinyhand
+tnefs-enough
 todometer
 tofu
 token-monitor

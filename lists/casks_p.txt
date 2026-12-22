@@ -537,6 +537,7 @@ godspeed
 goland
 gologin
 goodsync
+gp-connect
 gpg-suite
 gpg-suite-no-mail
 gpg-suite-pinentry
@@ -1156,6 +1157,7 @@ remote-buddy
 remote-desktop-manager
 remote-wake-up
 remotehamradio
+removemacai
 renamer
 reolink
 replacicon
