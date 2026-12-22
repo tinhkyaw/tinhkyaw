@@ -449,6 +449,7 @@ favro
 feed-the-beast
 fellow
 fender-universal-control
+fenn
 fetch-app
 ff-works
 fido2-manage

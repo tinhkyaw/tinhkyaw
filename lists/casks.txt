@@ -460,6 +460,7 @@ headlamp
 helio
 helium-browser
 herdr-app
+hermes-conduit
 hermes-desktop
 heroic
 hex-fiend
@@ -666,6 +667,7 @@ mater
 materialcraft
 mathcha-notebook
 mcpbundler
+mcpsafari
 mdhero
 media-converter
 mediahuman-audio-converter
