@@ -118,7 +118,6 @@ malus
 manus
 manus-cue
 marginnote
-markedit
 mcloud
 meituxiuxiu
 miaoyan
@@ -171,7 +170,6 @@ snapmaker-luban
 snapmaker-orca
 snug
 sodamusic
-sourcegit
 squirrel-app
 start
 status-trio

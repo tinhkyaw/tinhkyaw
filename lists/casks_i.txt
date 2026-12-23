@@ -218,6 +218,7 @@ font-sf-hebrew
 foqos
 fredm-fuse
 freeze
+fritax-2025
 fs-uae-emulator
 fs-uae-launcher
 fujifilm-tether-app

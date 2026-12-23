@@ -620,6 +620,7 @@ logseq-og
 look
 loom
 loomfy
+loopcraft
 losslesscut
 low-profile
 ltspice
@@ -659,6 +660,7 @@ mailx
 maintenance
 mangodisk
 markdown-preview
+markedit
 markpad
 markright
 markviewer
@@ -860,6 +862,7 @@ pallycompanion
 pandora
 panoply
 paperback
+paperweight
 paradev
 parallel-code
 paraview
@@ -1084,6 +1087,7 @@ sonobus
 soqlxplorer
 soulver-cli
 soundcraft
+sourcegit
 sourcetree
 sozoro
 space-rabbit
