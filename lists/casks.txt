@@ -373,6 +373,7 @@ free-podcast-transcription
 free-ruler
 free42-binary
 free42-decimal
+freebuff
 freecad
 freefilesync
 freelens

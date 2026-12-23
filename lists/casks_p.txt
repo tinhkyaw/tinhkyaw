@@ -594,7 +594,6 @@ ibm-aspera-connect
 ibm-cloud-cli
 ibm-notifier
 icab
-icollections
 iconchamp
 iconjar
 idagio
