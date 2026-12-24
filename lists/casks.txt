@@ -799,6 +799,7 @@ odbc-manager
 oleafly
 ollama-binary
 omlx
+omni
 omnidisksweeper
 omnigent
 onexrayse
