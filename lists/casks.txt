@@ -1,6 +1,7 @@
 0-ad
 activitywatch
 actual
+adapter
 adobe-acrobat-reader
 adobe-dng-converter
 adrafinil
@@ -70,6 +71,7 @@ athas
 atlas-app
 atoll
 atomic-chat
+attachecase
 au-lab
 audacity
 auto-claude
@@ -796,6 +798,7 @@ ocenaudio
 odbc-manager
 oleafly
 ollama-binary
+omlx
 omnidisksweeper
 omnigent
 onexrayse
@@ -1064,6 +1067,7 @@ sketch
 skills-manager
 skim
 skint
+skyfall
 slack
 sleek-app
 slidepilot
@@ -1335,7 +1339,6 @@ youtube-to-mp3
 yt-music
 yuzeguitarist-deck
 zap
-zappy
 zed
 zed-delta
 zen

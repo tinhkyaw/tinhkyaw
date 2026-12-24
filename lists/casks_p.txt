@@ -914,7 +914,7 @@ nifty-file-lists
 ninja-download-manager-ndm
 nitro-pdf-pro
 nomachine
-nomachine-enterprise-client
+nomachine-player
 nordic-nrf-command-line-tools
 nordlayer
 nordlocker
@@ -1267,7 +1267,6 @@ sigmaos
 silhouette-studio
 silo
 sim-genie
-simpholders
 simplemind
 singlebox
 singlecrystal

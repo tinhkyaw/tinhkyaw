@@ -183,7 +183,6 @@ elecom-mouse-util
 electron-cash
 electrum
 elemental
-elephicon
 emacs-app
 entry
 eobcanka
