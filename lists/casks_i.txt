@@ -508,6 +508,7 @@ roblox
 robloxstudio
 rocketman-choices-packager
 roku-remote-tool
+rooftop
 runelite
 ruswitcher
 rwts-pdfwriter

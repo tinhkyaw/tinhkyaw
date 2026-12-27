@@ -367,6 +367,7 @@ dropshare
 dropshelf
 dropzone
 drovio
+druva-insync
 duefocus
 duo-connect
 duplicacy-cli

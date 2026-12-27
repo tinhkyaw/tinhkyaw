@@ -266,6 +266,7 @@ devtoys
 dexed
 dhs
 diagnostics
+dictator
 diffcode
 diffusionbee
 digital
@@ -311,6 +312,7 @@ electron-fiddle
 ellipsus
 emdash
 emojipedia
+empryo
 enviouswispr
 epic-games
 equinox
@@ -325,6 +327,7 @@ exifrenamer
 exo
 expose
 fabric-app
+fanbar
 fanny
 fastdmg
 fbreader
@@ -400,6 +403,7 @@ genoffice
 geoda
 geolibre
 geomap
+geospoof-gps
 geotag
 geph
 gephi
@@ -415,6 +419,7 @@ gitbutler
 gitcomet
 gitfiend
 gitfit
+githalo
 github
 github-copilot-app
 github-copilot-for-xcode
@@ -656,6 +661,7 @@ mactoy
 mactracker
 maestri
 maestro
+magic-switch
 magicquit
 magnitude
 magpie
@@ -817,6 +823,7 @@ open-screen-sharing
 open-video-downloader
 open-webui
 openboard
+openbot
 openchamber
 openchrom
 openclaw
@@ -903,6 +910,7 @@ pingnoo
 pinta
 pique
 pixieditor
+pixivbiu-app
 plane
 planet
 plezy
@@ -996,7 +1004,6 @@ rex-app
 ricochet-refresh
 rio
 ripme
-rivet
 rnote
 roaringapps
 roslynpad
