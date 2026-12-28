@@ -163,6 +163,7 @@ sakura
 shadowsocksx-ng
 shell360
 shimonote
+shiyin
 simpletex
 sina-finance
 sjmcl
