@@ -142,6 +142,7 @@ capso
 capsomnia
 captain
 capy
+capybar
 cardinal
 cardinal-search
 caskhub
@@ -305,6 +306,7 @@ eez-studio
 effect-house
 effectcraft
 ego-lite
+egron
 elan
 elasticvue
 electerm
@@ -627,6 +629,7 @@ lockrattler
 lody
 logseq
 logseq-og
+longbridge
 look
 loom
 loomfy
@@ -880,7 +883,6 @@ paperweight
 paradev
 parallel-code
 paraview
-parsify
 paseo
 passenger-ide
 patchy

@@ -36,7 +36,6 @@ colima
 colordiff
 conda-zsh-completion
 container
-container-use
 cookiecutter
 cpanminus
 cromwell

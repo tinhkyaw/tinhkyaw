@@ -131,6 +131,7 @@ mubu
 mumuplayer
 musiver
 myagents
+mycard
 navicat-data-modeler
 neteasemusic
 nuphyio

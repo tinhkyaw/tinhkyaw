@@ -467,6 +467,7 @@ firezone
 fission
 fixkey
 fl-studio
+flectar-mail
 fleet-desktop
 flexoptix
 flic
