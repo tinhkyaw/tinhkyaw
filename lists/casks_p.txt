@@ -337,7 +337,6 @@ dfu-blaster-pro
 dialpad
 dictionaries
 digiexam
-direqual
 disk-diet
 disk-drill
 disk-expert

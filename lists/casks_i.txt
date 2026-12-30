@@ -569,6 +569,7 @@ steamcmd
 steelseries-gg
 stillcolor
 stockbit
+stremio-native
 structuredlogviewer
 studio-3t-community
 studiolink

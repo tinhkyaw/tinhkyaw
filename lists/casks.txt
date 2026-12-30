@@ -311,7 +311,9 @@ elan
 elasticvue
 electerm
 electron-fiddle
+elevenai
 ellipsus
+elyx
 emdash
 emojipedia
 empryo
@@ -597,6 +599,7 @@ kstars
 kubetail-app
 kugelblitz
 kunkun
+kurlo
 labplot
 ladybird
 langflow
@@ -753,6 +756,7 @@ mx-power-gadget
 mysql-shell
 mysqlworkbench
 mythic
+myxterm
 namechanger
 napari
 naps2
@@ -1110,6 +1114,7 @@ sourcetree
 sozoro
 space-rabbit
 spacedrive
+spaceeye
 sparsity
 spatial
 spectra-app
