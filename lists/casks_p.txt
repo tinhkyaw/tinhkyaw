@@ -524,6 +524,7 @@ get-backup-pro
 getoutline
 ghost-browser
 gifox
+gigperformer
 gitdifferent
 gitfinder
 gitfox
@@ -1449,6 +1450,7 @@ tinderbox
 tinkerwell
 tiny-shield
 tinymediamanager
+tiptoi-manager
 tldraw
 tldv
 tm-error-logger
