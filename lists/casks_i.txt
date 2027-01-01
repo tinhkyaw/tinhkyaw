@@ -488,6 +488,7 @@ qudedup-extract-tool
 quicktune
 quiet
 quitter
+quiver
 rancher
 raw-photo-processor
 raze

@@ -160,6 +160,7 @@ qqnews
 qspace-pro
 quarkclouddrive
 readmoreading
+recognizeme
 sakura
 shadowsocksx-ng
 shell360
