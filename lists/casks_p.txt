@@ -288,6 +288,7 @@ crystalmaker
 crystalviewer
 cuadriver
 curio
+cursor-origin
 cursorsense
 cursr
 cyberghost-vpn
@@ -1372,6 +1373,7 @@ superwhisper
 supremo
 surfshark
 surge
+surveyvisualizer
 suuntodm5
 swift-publisher
 swinsian
