@@ -60,6 +60,7 @@ bleunlock
 blitz-gg
 blobby-volley2
 blockstream
+bluebubbles
 bluesnooze
 bluestacks
 boinc
@@ -440,6 +441,7 @@ packages
 padloc
 pallotron-yubiswitch
 pangolin
+papercut-mobility-print-client
 pdf-over
 pdl
 pecunia
@@ -619,6 +621,7 @@ typora
 uefitool
 uhk-agent
 ulaa
+unifi-os-server
 unity-version-control
 unnaturalscrollwheels
 unshaky

@@ -571,6 +571,7 @@ hey-desktop
 hhkb-studio
 hiarcs-chess-explorer
 hides
+high-d
 highlight-ai
 historyhound
 hma-vpn
@@ -1478,6 +1479,7 @@ transcribe
 transfer
 transmit
 tree-outliner
+treemap
 tresorit
 trickster
 triggerflo

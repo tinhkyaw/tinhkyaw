@@ -696,6 +696,7 @@ mediainfo
 meetily
 meetingbar
 meetingrecorder
+meetingtranscriber
 meetmic
 mega
 meld
@@ -1097,6 +1098,7 @@ snipaste
 snowhush
 soapui
 socialstream
+softmaker-freeoffice
 sol
 solar2d
 solidcraft
@@ -1133,6 +1135,7 @@ squirrelsql
 ssdreporter-free
 stability-matrix
 stablebar
+stablyai-orca
 standard-notes
 stats
 steam

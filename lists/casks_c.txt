@@ -1,4 +1,6 @@
 115browser
+115life
+115wangpan
 5ire
 5kplayer
 adrive
